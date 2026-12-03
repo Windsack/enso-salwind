@@ -10,6 +10,29 @@ reports and the NOAA Relative Oceanic Niño Index (RONI). Supplementary
 analyses include La Niña, complete-winter permutation tests and a
 regression on continuous RONI.
 
+## Archived study · DOI
+
+**Version: 3 December 2026 · Preprint · Not yet peer reviewed.**
+
+- [Zenodo record and all nine archived files](https://doi.org/10.5281/zenodo.24794957)
+- [English manuscript (PDF)](https://zenodo.org/records/24794957/files/sal_enso_en_2026-12-03.pdf?download=1)
+- [German manuscript (PDF)](https://zenodo.org/records/24794957/files/sal_enso_de_2026-12-03.pdf?download=1)
+- [Author ORCID: 0009-0001-4354-8768](https://orcid.org/0009-0001-4354-8768)
+
+The record contains both manuscripts, three unchanged reproduction archives,
+licensing notices and a SHA-256 checksum manifest. The station archive ends
+on 15 November 2026; these analyses contain no observations from winter
+2026/27. The separately published winter analysis plan remains unchanged.
+
+**Citation:** Baier, M. (2026). *Wind Speed and Direction on Sal during
+El Niño* (Version 2026-12-03). Preprint. Zenodo.
+https://doi.org/10.5281/zenodo.24794957
+
+Study text and original figures: **CC BY 4.0**.
+The author's original analysis and reproduction code: **MIT License**.
+Third-party material retains its applicable terms.
+See the [licensing scope](https://zenodo.org/records/24794957/files/LICENSING.md?download=1).
+
 ## Study and data
 
 - [Study in English](https://sal.mbaier.com/enso/en.html)
@@ -71,12 +94,12 @@ explains how to interpret the result for a single winter.
 
 The analysis plan and interpretation note were published in German on 17 November 2026 in release winter-plan-2026-27-v1. English translations were added on 18 November 2026.
 
-| Document | English translation | German original |
+| Document | English translation | German version |
 |---|---|---|
 | Analysis plan | [English](gvac_analysis_plan_winter_2026-27_EN.md) | [Deutsch](gvac_auswertungsplan_winter_2026-27.md) |
 | Interpretation note | [English](winter_2026-27_interpretation_EN.md) | [Deutsch](winter_2026-27_einordnung.md) |
 
-[SHA-256 checksums of the German originals](SHA256SUMS)
+[SHA-256 checksums of the documents published on 17 November 2026](SHA256SUMS)
 
 ## Author and AI assistance
 

@@ -4,12 +4,35 @@
 
 Matthias Baier · Flughafen Amílcar Cabral (GVAC), Cabo Verde
 
-Das Projekt untersucht Unterschiede in Windstärke und Windrichtung am
+Das Projekt untersucht Unterschiede in Windgeschwindigkeit und Windrichtung am
 Flughafen Sal zwischen El Niño und neutralen Bedingungen. Grundlage sind
 archivierte Flugplatzwettermeldungen und der Relative Oceanic Niño Index
 (RONI) der NOAA. Ergänzende Auswertungen umfassen La Niña,
 Permutationstests mit vollständigen Wintern und eine Regression auf den
 kontinuierlichen RONI.
+
+## Archivierte Studie · DOI
+
+**Fassung: 3. Dezember 2026 · Preprint · Noch nicht wissenschaftlich begutachtet.**
+
+- [Zenodo-Eintrag und alle neun archivierten Dateien](https://doi.org/10.5281/zenodo.24794957)
+- [Deutsche Fassung (PDF)](https://zenodo.org/records/24794957/files/sal_enso_de_2026-12-03.pdf?download=1)
+- [Englische Fassung (PDF)](https://zenodo.org/records/24794957/files/sal_enso_en_2026-12-03.pdf?download=1)
+- [ORCID des Autors: 0009-0001-4354-8768](https://orcid.org/0009-0001-4354-8768)
+
+Der Eintrag enthält beide Manuskripte, drei unveränderte Reproduktionsarchive,
+Lizenzhinweise und eine SHA-256-Prüfsummenliste. Das Stationsarchiv endet
+am 15. November 2026; Beobachtungen aus Winter 2026/27 sind nicht enthalten.
+Der gesondert veröffentlichte Winter-Auswertungsplan bleibt unverändert.
+
+**Zitierweise:** Baier, M. (2026). *Wind Speed and Direction on Sal during
+El Niño* (Version 2026-12-03). Preprint. Zenodo.
+https://doi.org/10.5281/zenodo.24794957
+
+Studientext und eigene Abbildungen: **CC BY 4.0**.
+Eigener Analyse- und Reproduktionscode: **MIT-Lizenz**.
+Für Fremdmaterial gelten dessen jeweilige Bedingungen.
+Siehe die [Lizenzabgrenzung](https://zenodo.org/records/24794957/files/LICENSING.md?download=1).
 
 ## Studie und Daten
 
@@ -73,17 +96,17 @@ Der Auswertungsplan legt fest, wie Dezember 2026 bis Februar 2027 mit
 der historischen neutralen Referenz verglichen werden. Eine ergänzende
 Notiz erläutert die Einordnung des Ergebnisses einer einzelnen Saison.
 
-Die deutschen Originale wurden am 17. November 2026 im
+Der Auswertungsplan und die Einordnungsnotiz wurden am 17. November 2026 im
 [Release winter-plan-2026-27-v1](https://github.com/Windsack/enso-salwind/releases/tag/winter-plan-2026-27-v1)
 veröffentlicht. Die englischen Übersetzungen wurden am 18. November 2026
 erstellt.
 
-| Dokument | Deutsches Original | Englische Übersetzung |
+| Dokument | Deutsche Fassung | Englische Übersetzung |
 |---|---|---|
 | Auswertungsplan | [Deutsch](gvac_auswertungsplan_winter_2026-27.md) | [English](gvac_analysis_plan_winter_2026-27_EN.md) |
 | Einordnungsnotiz | [Deutsch](winter_2026-27_einordnung.md) | [English](winter_2026-27_interpretation_EN.md) |
 
-[SHA-256-Prüfsummen der deutschen Originale](SHA256SUMS)
+[SHA-256-Prüfsummen der am 17. November 2026 veröffentlichten Dokumente](SHA256SUMS)
 
 ## Autor und KI-Unterstützung
 
