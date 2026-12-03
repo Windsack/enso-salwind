@@ -46,6 +46,27 @@ Die deutsche und englische Webfassung der Studie wurden entsprechend
 überarbeitet. Frühere Releases und der veröffentlichte Winterplan
 2026/27 bleiben unverändert.
 
+### Explorative DJF-Erweiterung · 3. Dezember 2026
+
+Die Studie enthält nun explorative Wintervergleiche aller drei
+ENSO-Phasen, die absolute und relative tägliche Windspanne sowie
+eine Zeitprüfung für 2010–2020.
+
+- [Eigenständig ausführbares Reproduktionspaket](https://sal.mbaier.com/enso/downloads/gvac-djf-extension-v1.tar.gz)
+- [SHA-256-Prüfsumme](https://sal.mbaier.com/enso/downloads/gvac-djf-extension-v1.tar.gz.sha256)
+
+Das Paket enthält ausgewählte Stundenmeldungen, die ENSO-Monatsdatei,
+Analyseskripte, eine zweisprachige Anleitung und Referenzergebnisse.
+`python3 RUN_REPRODUCTION.py` berechnet alle drei Analysen neu und
+prüft zwölf numerische Ergebnis-CSVs bytegenau.
+
+Die absolute Tageswindspanne war in der strengen El-Niño-Auswahl und
+der gepoolten Nicht-El-Niño-Referenz ähnlich groß; die relative Spanne
+lag bei El Niño höher. Sie enthält das Tagesmittel im Nenner.
+Die Phasengruppen unterscheiden sich zeitlich, und die Böenvergleiche
+waren empfindlich gegenüber dem gewählten Zeitraum.
+Alle Erweiterungen bleiben explorativ.
+
 ## Winter 2026/27
 
 Der Auswertungsplan legt fest, wie Dezember 2026 bis Februar 2027 mit

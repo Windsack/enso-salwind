@@ -42,6 +42,27 @@ range is a descriptive sensitivity measure, not an uncertainty interval.
 The study's English and German web versions were updated accordingly.
 Earlier releases and the published winter 2026/27 plan remain unchanged.
 
+### Exploratory DJF extension · 3 December 2026
+
+The study now includes exploratory winter comparisons of all three ENSO
+phases, absolute and relative daily wind range, and a 2010–2020 temporal
+sensitivity check.
+
+- [Self-contained reproduction package](https://sal.mbaier.com/enso/downloads/gvac-djf-extension-v1.tar.gz)
+- [SHA-256 checksum](https://sal.mbaier.com/enso/downloads/gvac-djf-extension-v1.tar.gz.sha256)
+
+The package contains selected hourly inputs, the ENSO monthly file,
+analysis scripts, bilingual instructions and reference results.
+`python3 RUN_REPRODUCTION.py` reruns all three analyses and verifies
+twelve numerical CSV outputs byte for byte.
+
+Absolute daily wind range was similar in the strict El Niño and pooled
+non-El Niño samples; relative range was higher during El Niño.
+Relative range includes daily mean wind speed in its denominator.
+Temporal composition differs between phase groups, and gust-report
+comparisons were sensitive to the period selected. All extensions
+remain exploratory.
+
 ## Winter 2026/27
 
 The analysis plan specifies how December 2026 through February 2027 will
