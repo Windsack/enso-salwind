@@ -21,14 +21,30 @@ kontinuierlichen RONI.
 ## Reproduktion
 
 - [Öffentliches Reproduktionspaket, November 2026, Version 1](https://sal.mbaier.com/enso/downloads/gvac_enso_reproduction_2026-11_public_v1.tar.gz)
-- [Reproduktionsnachtrag zu den DJF-Analysen, Version 1](https://github.com/Windsack/enso-salwind/releases/tag/djf-reproduction-v1)
+- [DJF-Reproduktionsnachtrag v2 · 3. Dezember 2026](https://sal.mbaier.com/enso/downloads/gvac-djf-reproduction-v2.tar.gz)
+- [SHA-256-Prüfsumme für v2](https://sal.mbaier.com/enso/downloads/gvac-djf-reproduction-v2.tar.gz.sha256)
+- [Früheres DJF-Release v1](https://github.com/Windsack/enso-salwind/releases/tag/djf-reproduction-v1)
 
 Das öffentliche Paket reproduziert die Kalendermonats- und
 Dreimonatsvergleiche sowie Abbildungen 1 und S1 aus den enthaltenen
-Monatsdaten. Der DJF-Nachtrag reproduziert die Drei-Phasen-Auswertung,
-den Vergleich mit gepoolter Referenz, die Permutationstests auf
-Winterebene und die RONI-Regression einschließlich des Intervalls der
-Steigung. Beide Pakete enthalten Anleitungen.
+Monatsdaten.
+
+Der eigenständig ausführbare DJF-Nachtrag v2 enthält die Monatsdatei,
+drei Skripte, eine zweisprachige Anleitung, Referenzausgaben und
+Dateiprüfsummen. Er reproduziert die Drei-Phasen-Auswertung, den Vergleich
+mit gepoolter Referenz, die bisherigen Winter- und Regressionsrechnungen
+sowie die Auslassung ganzer Episoden- oder Winterblöcke.
+
+Die bisherige Permutationsrechnung erhält gemeinsame ENSO-Episoden
+nicht. Auch das konventionelle OLS-Intervall berücksichtigt
+Episodenabhängigkeit nicht. Diese Rechnungen bleiben zur Nachvollziehbarkeit
+enthalten und sind keine episodenbereinigte statistische Absicherung.
+Die Blockauslassungsspanne ist eine deskriptive Empfindlichkeitskennzahl,
+kein Unsicherheitsintervall.
+
+Die deutsche und englische Webfassung der Studie wurden entsprechend
+überarbeitet. Frühere Releases und der veröffentlichte Winterplan
+2026/27 bleiben unverändert.
 
 ## Winter 2026/27
 

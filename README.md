@@ -20,13 +20,27 @@ regression on continuous RONI.
 ## Reproduction
 
 - [Public reproduction package, November 2026, version 1](https://sal.mbaier.com/enso/downloads/gvac_enso_reproduction_2026-11_public_v1.tar.gz)
-- [DJF supplementary analyses, reproduction v1](https://github.com/Windsack/enso-salwind/releases/tag/djf-reproduction-v1)
+- [DJF supplementary analyses, reproduction v2 · 3 December 2026](https://sal.mbaier.com/enso/downloads/gvac-djf-reproduction-v2.tar.gz)
+- [SHA-256 checksum for v2](https://sal.mbaier.com/enso/downloads/gvac-djf-reproduction-v2.tar.gz.sha256)
+- [Earlier DJF release v1](https://github.com/Windsack/enso-salwind/releases/tag/djf-reproduction-v1)
 
 The public package reproduces the calendar-month and three-month
 comparisons and Figures 1 and S1 from the supplied monthly data.
-The DJF supplement reproduces the three-phase analysis, the pooled
-reference comparison, the winter-level permutation tests and the RONI
-regression with its slope interval. Both packages include instructions.
+
+The self-contained DJF supplement v2 includes the monthly input, three
+scripts, bilingual instructions, reference outputs and file checksums.
+It reproduces the three-phase analysis, pooled-reference comparison,
+earlier winter and regression calculations, and omission of entire
+episode or winter blocks.
+
+The earlier permutation calculation does not preserve shared ENSO
+episodes. The conventional OLS interval also does not account for episode
+dependence. These calculations are retained for transparency and do not
+provide inference accounting for episode dependence. The block-omission
+range is a descriptive sensitivity measure, not an uncertainty interval.
+
+The study's English and German web versions were updated accordingly.
+Earlier releases and the published winter 2026/27 plan remain unchanged.
 
 ## Winter 2026/27
 
